@@ -1,0 +1,20 @@
+.node {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: #1e293b;
+    border: 2px solid #3b82f6;
+    border-bottom: 4px solid #3b82f6;
+    color: white;
+    border-radius: 10px;
+    padding: 15px;
+    width: 200px;
+    height: 100px;
+    cursor: grab;
+    user-select: none;
+    transition: box-shadows 0.3s ease;
+}
+
+.node:hover {
+    box-shadow: 0px 8px 14px #3b82f6;
+}
